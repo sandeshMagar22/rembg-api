@@ -1,5 +1,6 @@
 rembg
 flask
 gunicorn
-numpy
+onnxruntime
 pillow
+numpy
