@@ -1,2 +1,5 @@
 rembg
 flask
+gunicorn
+numpy
+pillow
