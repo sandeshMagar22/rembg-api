@@ -4,7 +4,7 @@ from io import BytesIO
 
 app = Flask(__name__)
 
-@app.route("/remove_bg", methods=["POST"])
+@app.route("/", methods=["POST"])
 def remove_bg():
     if "file" not in request.files:
         return {"error": "No file uploaded"}, 400
